@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Consulta de Notas Parciales</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#d9d6cd;
+}
+
+/* Encabezado rojo */
+header{
+    background:#c7433a;
+    color:white;
+    text-align:center;
+    padding:6px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+/* Caja login */
+.login-box{
+    width:320px;
+    background:#e6dfcf;
+    margin:70px auto;
+    padding:15px;
+    border:1px solid #b94a42;
+    border-radius:6px;
+    font-size:12px;
+}
+
+/* Tabla login */
+.login-table{
+    width:100%;
+}
+
+.login-table td{
+    padding:4px;
+}
+
+.login-table input{
+    width:140px;
+    padding:3px;
+    font-size:12px;
+}
+
+/* Botón */
+button{
+    background:#a7332b;
+    color:white;
+    border:none;
+    padding:5px 12px;
+    font-size:11px;
+    cursor:pointer;
+    margin-top:8px;
+}
+
+button:hover{
+    background:#8c2a23;
+}
+
+.mensaje{
+    font-size:11px;
+    margin-top:10px;
+    text-align:center;
+}
+
+/* PANEL */
+#panel{
+    display:none;
+    width:850px;
+    margin:20px auto;
+}
+
+.datos{
+    padding:8px;
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+/* TABLA */
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    background:white;
+}
+
+th,td{
+    border:1px solid #999;
+    padding:6px;
+    text-align:center;
+}
+
+th{
+    background:#e6dfcf;
+}
+</style>
+
+<script>
+function ingresar(){
+    document.getElementById("login").style.display="none";
+    document.getElementById("panel").style.display="block";
+}
+</script>
+
+</head>
+<body>
+
+<header>
+    Consulta de Notas Parciales
+</header>
+
+<!-- LOGIN -->
+<div id="login" class="login-box">
+
+<table class="login-table">
+<tr>
+    <td align="right">Usuario:</td>
+    <td><input type="text"></td>
+</tr>
+
+<tr>
+    <td align="right">Clave:</td>
+    <td><input type="password"></td>
+</tr>
+</table>
+
+<div style="text-align:center;">
+    <button onclick="ingresar()">CONSULTAR</button>
+</div>
+
+<div class="mensaje">
+    Sr. Alumno: Ingrese el Usuario y Clave que utilizó en su última matrícula
+</div>
+
+</div>
+
+
+<!-- PANEL -->
+<div id="panel">
+
+<div class="datos">
+CUI: 20242328 &nbsp;&nbsp; [CRUZ TICONA JHOEP JACOB]
+</div>
+
+<div class="datos">
+INGENIERÍA DE SISTEMAS &nbsp;&nbsp; Periodo: 2025-B
+</div>
+
+<table>
+<tr>
+<th>Nro</th>
+<th>Asignatura</th>
+<th>Parcial</th>
+<th>Grupo</th>
+<th>Nota</th>
+<th>Peso</th>
+<th>Ausente</th>
+</tr>
+
+<tr><td>1</td><td>ARQUITECTURA DE COMPUTADORAS</td><td>EVAL. CONTINUA 1</td><td>A</td><td>17</td><td>10%</td><td>No</td></tr>
+<tr><td>2</td><td>ARQUITECTURA DE COMPUTADORAS</td><td>EXAMEN 1</td><td>A</td><td>11</td><td>10%</td><td>No</td></tr>
+<tr><td>3</td><td>ARQUITECTURA DE COMPUTADORAS</td><td>EVAL. CONTINUA 2</td><td>A</td><td>15</td><td>20%</td><td>No</td></tr>
+<tr><td>4</td><td>ARQUITECTURA DE COMPUTADORAS</td><td>EXAMEN 2</td><td>A</td><td>10</td><td>20%</td><td>No</td></tr>
+<tr><td>5</td><td>ARQUITECTURA DE COMPUTADORAS</td><td>EVAL. CONTINUA 3</td><td>A</td><td>16</td><td>20%</td><td>No</td></tr>
+<tr><td>6</td><td>ARQUITECTURA DE COMPUTADORAS</td><td>EXAMEN FINAL</td><td>A</td><td>18</td><td>20%</td><td>No</td></tr>
+<tr><td colspan="7" style="border:none; height:12px;"></td></tr>
+
+<tr><td>7</td><td>INTERACCIÓN HUMANO COMPUTADOR</td><td>EVAL. CONTINUA 1</td><td>A</td><td>15</td><td>10%</td><td>No</td></tr>
+<tr><td>8</td><td>INTERACCIÓN HUMANO COMPUTADOR</td><td>EXAMEN 1</td><td>A</td><td>13</td><td>10%</td><td>No</td></tr>
+<tr><td>9</td><td>INTERACCIÓN HUMANO COMPUTADOR</td><td>EVAL. CONTINUA 2</td><td>A</td><td>17</td><td>20%</td><td>No</td></tr>
+<tr><td>10</td><td>INTERACCIÓN HUMANO COMPUTADOR</td><td>EXAMEN 2</td><td>A</td><td>12</td><td>20%</td><td>No</td></tr>
+<tr><td>11</td><td>INTERACCIÓN HUMANO COMPUTADOR</td><td>EVAL. CONTINUA 3</td><td>A</td><td>10</td><td>20%</td><td>No</td></tr>
+<tr><td>12</td><td>INTERACCIÓN HUMANO COMPUTADOR</td><td>EXAMEN FINAL</td><td>A</td><td>17</td><td>20%</td><td>No</td></tr>
+<tr><td colspan="7" style="border:none; height:12px;"></td></tr>
+
+<tr><td>13</td><td>MÉTODOS DE INVESTIGACIÓN Y REDACCIÓN</td><td>EVAL. CONTINUA 1</td><td>A</td><td>18</td><td>10%</td><td>No</td></tr>
+<tr><td>14</td><td>MÉTODOS DE INVESTIGACIÓN Y REDACCIÓN</td><td>EXAMEN 1</td><td>A</td><td>11</td><td>10%</td><td>No</td></tr>
+<tr><td>15</td><td>MÉTODOS DE INVESTIGACIÓN Y REDACCIÓN</td><td>EVAL. CONTINUA 2</td><td>A</td><td>16</td><td>20%</td><td>No</td></tr>
+<tr><td>16</td><td>MÉTODOS DE INVESTIGACIÓN Y REDACCIÓN</td><td>EXAMEN 2</td><td>A</td><td>12</td><td>20%</td><td>No</td></tr>
+<tr><td>17</td><td>MÉTODOS DE INVESTIGACIÓN Y REDACCIÓN</td><td>EVAL. CONTINUA 3</td><td>A</td><td>16</td><td>20%</td><td>No</td></tr>
+<tr><td>18</td><td>MÉTODOS DE INVESTIGACIÓN Y REDACCIÓN</td><td>EXAMEN FINAL</td><td>A</td><td>17</td><td>20%</td><td>No</td></tr>
+<tr><td colspan="7" style="border:none; height:12px;"></td></tr>
+
+<tr><td>19</td><td>ESTADÍSTICA MATEMÁTICA Y PROBABILIDADES</td><td>EVAL. CONTINUA 1</td><td>A</td><td>14</td><td>10%</td><td>No</td></tr>
+<tr><td>20</td><td>ESTADÍSTICA MATEMÁTICA Y PROBABILIDADES</td><td>EXAMEN 1</td><td>A</td><td>11</td><td>10%</td><td>No</td></tr>
+<tr><td>21</td><td>ESTADÍSTICA MATEMÁTICA Y PROBABILIDADES</td><td>EVAL. CONTINUA 2</td><td>A</td><td>12</td><td>20%</td><td>No</td></tr>
+<tr><td>22</td><td>ESTADÍSTICA MATEMÁTICA Y PROBABILIDADES</td><td>EXAMEN 2</td><td>A</td><td>12</td><td>20%</td><td>No</td></tr>
+<tr><td>23</td><td>ESTADÍSTICA MATEMÁTICA Y PROBABILIDADES</td><td>EVAL. CONTINUA 3</td><td>A</td><td>13</td><td>20%</td><td>No</td></tr>
+<tr><td>24</td><td>ESTADÍSTICA MATEMÁTICA Y PROBABILIDADES</td><td>EXAMEN FINAL</td><td>A</td><td>17</td><td>20%</td><td>No</td></tr>
+<tr><td colspan="7" style="border:none; height:12px;"></td></tr>
+
+<tr><td>25</td><td>ENFOQUE EMPRESARIAL</td><td>EVAL. CONTINUA 1</td><td>A</td><td>15</td><td>10%</td><td>No</td></tr>
+<tr><td>26</td><td>ENFOQUE EMPRESARIAL</td><td>EXAMEN 1</td><td>A</td><td>16</td><td>10%</td><td>No</td></tr>
+<tr><td>27</td><td>ENFOQUE EMPRESARIAL</td><td>EVAL. CONTINUA 2</td><td>A</td><td>12</td><td>20%</td><td>No</td></tr>
+<tr><td>28</td><td>ENFOQUE EMPRESARIAL</td><td>EXAMEN 2</td><td>A</td><td>12</td><td>20%</td><td>No</td></tr>
+<tr><td>29</td><td>ENFOQUE EMPRESARIAL</td><td>EVAL. CONTINUA 3</td><td>A</td><td>10</td><td>20%</td><td>No</td></tr>
+<tr><td>30</td><td>ENFOQUE EMPRESARIAL</td><td>EXAMEN FINAL</td><td>A</td><td>17</td><td>20%</td><td>No</td></tr>
+
+
+
+
+</table>
+
+</div>
+
+</body>
+</html>
